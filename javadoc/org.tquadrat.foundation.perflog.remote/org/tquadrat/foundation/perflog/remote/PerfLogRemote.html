@@ -55,7 +55,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.perflog.remote 0.25.16 API</p></div>      <p>Build: 2026-12-15T08:04:25.402254816Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Library<br>org.tquadrat.foundation.perflog.remote 0.25.16 API</p></div>      <p>Build: 2026-12-17T09:15:29.035490203Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -164,8 +164,8 @@ extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/ja
 <div class="block"><p>The declaration of a remote client for the Foundation
 Performance Logging and Monitoring.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
 <dd>$Id: PerfLogRemote.java 1248 2026-05-17 11:08:34Z tquadrat $</dd>
 <dt>Since:</dt>
@@ -219,148 +219,155 @@ in the MBean server: "org.tquadrat.foundation.PerfLog"</div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_AbortedRuns" class="member-name-link">JSONField_AbortedRuns</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Number that holds the number of aborted runs for
-the performance section: "Aborted".</div>
+<div class="block">The name of the JSON Number that holds the number of
+aborted runs for the performance section: "Aborted".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Cause" class="member-name-link">JSONField_Cause</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the cause for the abort of a
-performance section: "Cause".</div>
+<div class="block">The name of the JSON String that holds the cause for the
+abort of a performance section: "Cause".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_CompletedRuns" class="member-name-link">JSONField_CompletedRuns</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Number that holds the number of completed runs for
-the performance section: "Completed".</div>
+<div class="block">The name of the JSON Number that holds the number of
+completed runs for the performance section: "Completed".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Context" class="member-name-link">JSONField_Context</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON Object that holds the performance section context:
-"Context".</div>
+<div class="block">The name of the JSON Object that holds the performance
+section context: "Context".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_ElapsedTime" class="member-name-link">JSONField_ElapsedTime</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Object that holds the elapsed time: "ElapsedTime".</div>
+<div class="block">The name of the JSON Object that holds the elapsed time:
+"ElapsedTime".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Error" class="member-name-link">JSONField_Error</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON Object that holds an error message: "Error".</div>
+<div class="block">The name of the JSON Object that holds an error message:
+"Error".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_ExceededThreshold" class="member-name-link">JSONField_ExceededThreshold</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON boolean that holds threshold exceeded flag:
-"ExceededThreshold".</div>
+<div class="block">The name of the JSON boolean that holds threshold exceeded
+flag: "ExceededThreshold".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_FirstStart" class="member-name-link">JSONField_FirstStart</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the time of the first start of
-the performance section: "FirstStart".</div>
+<div class="block">The name of the JSON String that holds the time of the
+first start of the performance section: "FirstStart".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_LastUpdated" class="member-name-link">JSONField_LastUpdated</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON String that holds the time when the performance
-section was last updated: "LastUpdated".</div>
+<div class="block">The name of the JSON String that holds the time when the
+performance section was last updated: "LastUpdated".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Message" class="member-name-link">JSONField_Message</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the text of an error message:
-"Message".</div>
+<div class="block">The name of the JSON String that holds the text of an
+error message: "Message".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_Section" class="member-name-link">JSONField_Section</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Object that holds the data from the performance
-section: "PerformanceSection".</div>
+<div class="block">The name of the JSON Object that holds the data from the
+performance section: "PerformanceSection".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_SectionDescription" class="member-name-link">JSONField_SectionDescription</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the description of the
-performance section: "Description".</div>
+<div class="block">The name of the JSON String that holds the description of
+the performance section: "Description".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_SectionIgnored" class="member-name-link">JSONField_SectionIgnored</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Boolean that holds the flag indicating whether the
-performance section is currently ignored: "Ignored".</div>
+<div class="block">The name of the JSON Boolean that holds the flag
+indicating whether the performance section is currently ignored:
+"Ignored".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_SectionName" class="member-name-link">JSONField_SectionName</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the name of the performance
-section: "Name".</div>
+<div class="block">The name of the JSON String that holds the name of the
+performance section: "Name".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_SectionStatistics" class="member-name-link">JSONField_SectionStatistics</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Object that holds the execution statistics of the
-performance section: "Statistics".</div>
+<div class="block">The name of the JSON Object that holds the execution
+statistics of the performance section: "Statistics".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_SectionThreshold" class="member-name-link">JSONField_SectionThreshold</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON Object that holds the threshold time from the
-performance section: "Threshold".</div>
+<div class="block">The name of the JSON Object that holds the threshold time
+from the performance section: "Threshold".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_SectionThresholdOnlyReport" class="member-name-link">JSONField_SectionThresholdOnlyReport</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON boolean that holds the flag indicating whether a
-report should be sent only when the threshold was exceeded: "ThresholdOnlyReport".</div>
+<div class="block">The name of the JSON boolean that holds the flag
+indicating whether a report should be sent only when the threshold was
+exceeded: "ThresholdOnlyReport".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_SectionTimeout" class="member-name-link">JSONField_SectionTimeout</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON Object that holds the timeout time from the
-performance section: "Timeout".</div>
+<div class="block">The name of the JSON Object that holds the timeout time
+from the performance section: "Timeout".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_StartTime" class="member-name-link">JSONField_StartTime</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON String that holds the time when the performance
-section was entered: "StartTime".</div>
+<div class="block">The name of the JSON String that holds the time when the
+performance section was entered: "StartTime".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Success" class="member-name-link">JSONField_Success</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON Object that holds a success message: "Success".</div>
+<div class="block">The name of the JSON Object that holds a success message:
+"Success".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_ThresholdExceededRuns" class="member-name-link">JSONField_ThresholdExceededRuns</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Number that holds the number of performance
-section runs where the threshold was exceeded: "ThresholdExceeded".</div>
+<div class="block">The name of the JSON Number that holds the number of
+performance section runs where the threshold was exceeded:
+"ThresholdExceeded".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_TimedOut" class="member-name-link">JSONField_TimedOut</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON boolean that holds timed out flag: "IsTimedOut".</div>
+<div class="block">The name of the JSON boolean that holds timed out flag:
+"IsTimedOut".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_TimedOutRuns" class="member-name-link">JSONField_TimedOutRuns</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Number that holds the number of performance
-section runs that timed out: "TimedOut".</div>
+<div class="block">The name of the JSON Number that holds the number of
+performance section runs that timed out: "TimedOut".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#JSONField_Unit" class="member-name-link">JSONField_Unit</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The name of the JSON String that holds the unit for the dimension from
-a dimensioned value: "Unit".</div>
+<div class="block">The name of the JSON String that holds the unit for the
+dimension from a dimensioned value: "Unit".</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#JSONField_Value" class="member-name-link">JSONField_Value</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The name of the JSON Number that holds the value from a dimensioned
-value: "Value".</div>
+<div class="block">The name of the JSON Number that holds the value from a
+dimensioned value: "Value".</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MBEAN_TYPE" class="member-name-link">MBEAN_TYPE</a></code></div>
@@ -480,8 +487,8 @@ in the MBean server: "org.tquadrat.foundation.PerfLog".</p></div>
 <h3>JSONField_Aborted</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-70">JSONField_Aborted</a></span></div>
-<div class="block">The name of the JSON boolean that holds the aborted flag:
-"IsAborted".</div>
+<div class="block"><p>The name of the JSON boolean that holds the aborted flag:
+"IsAborted".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -498,8 +505,8 @@ in the MBean server: "org.tquadrat.foundation.PerfLog".</p></div>
 <h3>JSONField_AbortedRuns</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-77">JSONField_AbortedRuns</a></span></div>
-<div class="block">The name of the JSON Number that holds the number of aborted runs for
-the performance section: "Aborted".</div>
+<div class="block"><p>The name of the JSON Number that holds the number of
+aborted runs for the performance section: "Aborted".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -516,8 +523,8 @@ the performance section: "Aborted".</div>
 <h3>JSONField_Cause</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-84">JSONField_Cause</a></span></div>
-<div class="block">The name of the JSON String that holds the cause for the abort of a
-performance section: "Cause".</div>
+<div class="block"><p>The name of the JSON String that holds the cause for the
+abort of a performance section: "Cause".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -534,8 +541,8 @@ performance section: "Cause".</div>
 <h3>JSONField_CompletedRuns</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-91">JSONField_CompletedRuns</a></span></div>
-<div class="block">The name of the JSON Number that holds the number of completed runs for
-the performance section: "Completed".</div>
+<div class="block"><p>The name of the JSON Number that holds the number of
+completed runs for the performance section: "Completed".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -552,8 +559,8 @@ the performance section: "Completed".</div>
 <h3>JSONField_Context</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-98">JSONField_Context</a></span></div>
-<div class="block">The name of the JSON Object that holds the performance section context:
-"Context".</div>
+<div class="block"><p>The name of the JSON Object that holds the performance
+section context: "Context".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -569,8 +576,9 @@ the performance section: "Completed".</div>
 <section class="detail" id="JSONField_ElapsedTime">
 <h3>JSONField_ElapsedTime</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-104">JSONField_ElapsedTime</a></span></div>
-<div class="block">The name of the JSON Object that holds the elapsed time: "ElapsedTime".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-105">JSONField_ElapsedTime</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds the elapsed time:
+"ElapsedTime".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -586,8 +594,9 @@ the performance section: "Completed".</div>
 <section class="detail" id="JSONField_Error">
 <h3>JSONField_Error</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-110">JSONField_Error</a></span></div>
-<div class="block">The name of the JSON Object that holds an error message: "Error".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-112">JSONField_Error</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds an error message:
+"Error".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -603,9 +612,9 @@ the performance section: "Completed".</div>
 <section class="detail" id="JSONField_ExceededThreshold">
 <h3>JSONField_ExceededThreshold</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-117">JSONField_ExceededThreshold</a></span></div>
-<div class="block">The name of the JSON boolean that holds threshold exceeded flag:
-"ExceededThreshold".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-119">JSONField_ExceededThreshold</a></span></div>
+<div class="block"><p>The name of the JSON boolean that holds threshold exceeded
+flag: "ExceededThreshold".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -621,9 +630,9 @@ the performance section: "Completed".</div>
 <section class="detail" id="JSONField_FirstStart">
 <h3>JSONField_FirstStart</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-124">JSONField_FirstStart</a></span></div>
-<div class="block">The name of the JSON String that holds the time of the first start of
-the performance section: "FirstStart".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-126">JSONField_FirstStart</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the time of the
+first start of the performance section: "FirstStart".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -639,9 +648,9 @@ the performance section: "FirstStart".</div>
 <section class="detail" id="JSONField_LastUpdated">
 <h3>JSONField_LastUpdated</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-131">JSONField_LastUpdated</a></span></div>
-<div class="block">The name of the JSON String that holds the time when the performance
-section was last updated: "LastUpdated".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-133">JSONField_LastUpdated</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the time when the
+performance section was last updated: "LastUpdated".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -657,9 +666,9 @@ section was last updated: "LastUpdated".</div>
 <section class="detail" id="JSONField_Message">
 <h3>JSONField_Message</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-138">JSONField_Message</a></span></div>
-<div class="block">The name of the JSON String that holds the text of an error message:
-"Message".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-140">JSONField_Message</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the text of an
+error message: "Message".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -675,9 +684,9 @@ section was last updated: "LastUpdated".</div>
 <section class="detail" id="JSONField_Section">
 <h3>JSONField_Section</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-145">JSONField_Section</a></span></div>
-<div class="block">The name of the JSON Object that holds the data from the performance
-section: "PerformanceSection".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-147">JSONField_Section</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds the data from the
+performance section: "PerformanceSection".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -693,9 +702,9 @@ section: "PerformanceSection".</div>
 <section class="detail" id="JSONField_SectionDescription">
 <h3>JSONField_SectionDescription</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-152">JSONField_SectionDescription</a></span></div>
-<div class="block">The name of the JSON String that holds the description of the
-performance section: "Description".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-154">JSONField_SectionDescription</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the description of
+the performance section: "Description".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -711,9 +720,10 @@ performance section: "Description".</div>
 <section class="detail" id="JSONField_SectionIgnored">
 <h3>JSONField_SectionIgnored</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-159">JSONField_SectionIgnored</a></span></div>
-<div class="block">The name of the JSON Boolean that holds the flag indicating whether the
-performance section is currently ignored: "Ignored".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-162">JSONField_SectionIgnored</a></span></div>
+<div class="block"><p>The name of the JSON Boolean that holds the flag
+indicating whether the performance section is currently ignored:
+"Ignored".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -729,9 +739,9 @@ performance section is currently ignored: "Ignored".</div>
 <section class="detail" id="JSONField_SectionName">
 <h3>JSONField_SectionName</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-166">JSONField_SectionName</a></span></div>
-<div class="block">The name of the JSON String that holds the name of the performance
-section: "Name".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-169">JSONField_SectionName</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the name of the
+performance section: "Name".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -747,9 +757,9 @@ section: "Name".</div>
 <section class="detail" id="JSONField_SectionStatistics">
 <h3>JSONField_SectionStatistics</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-173">JSONField_SectionStatistics</a></span></div>
-<div class="block">The name of the JSON Object that holds the execution statistics of the
-performance section: "Statistics".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-176">JSONField_SectionStatistics</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds the execution
+statistics of the performance section: "Statistics".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -765,9 +775,9 @@ performance section: "Statistics".</div>
 <section class="detail" id="JSONField_SectionThreshold">
 <h3>JSONField_SectionThreshold</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-180">JSONField_SectionThreshold</a></span></div>
-<div class="block">The name of the JSON Object that holds the threshold time from the
-performance section: "Threshold".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-183">JSONField_SectionThreshold</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds the threshold time
+from the performance section: "Threshold".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -783,9 +793,10 @@ performance section: "Threshold".</div>
 <section class="detail" id="JSONField_SectionThresholdOnlyReport">
 <h3>JSONField_SectionThresholdOnlyReport</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-187">JSONField_SectionThresholdOnlyReport</a></span></div>
-<div class="block">The name of the JSON boolean that holds the flag indicating whether a
-report should be sent only when the threshold was exceeded: "ThresholdOnlyReport".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-191">JSONField_SectionThresholdOnlyReport</a></span></div>
+<div class="block"><p>The name of the JSON boolean that holds the flag
+indicating whether a report should be sent only when the threshold was
+exceeded: "ThresholdOnlyReport".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -801,9 +812,9 @@ report should be sent only when the threshold was exceeded: "ThresholdOnlyReport
 <section class="detail" id="JSONField_SectionTimeout">
 <h3>JSONField_SectionTimeout</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-194">JSONField_SectionTimeout</a></span></div>
-<div class="block">The name of the JSON Object that holds the timeout time from the
-performance section: "Timeout".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-198">JSONField_SectionTimeout</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds the timeout time
+from the performance section: "Timeout".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -819,9 +830,9 @@ performance section: "Timeout".</div>
 <section class="detail" id="JSONField_StartTime">
 <h3>JSONField_StartTime</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-201">JSONField_StartTime</a></span></div>
-<div class="block">The name of the JSON String that holds the time when the performance
-section was entered: "StartTime".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-205">JSONField_StartTime</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the time when the
+performance section was entered: "StartTime".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -837,8 +848,9 @@ section was entered: "StartTime".</div>
 <section class="detail" id="JSONField_Success">
 <h3>JSONField_Success</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-207">JSONField_Success</a></span></div>
-<div class="block">The name of the JSON Object that holds a success message: "Success".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-212">JSONField_Success</a></span></div>
+<div class="block"><p>The name of the JSON Object that holds a success message:
+"Success".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -854,9 +866,10 @@ section was entered: "StartTime".</div>
 <section class="detail" id="JSONField_ThresholdExceededRuns">
 <h3>JSONField_ThresholdExceededRuns</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-214">JSONField_ThresholdExceededRuns</a></span></div>
-<div class="block">The name of the JSON Number that holds the number of performance
-section runs where the threshold was exceeded: "ThresholdExceeded".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-220">JSONField_ThresholdExceededRuns</a></span></div>
+<div class="block"><p>The name of the JSON Number that holds the number of
+performance section runs where the threshold was exceeded:
+"ThresholdExceeded".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -872,8 +885,9 @@ section runs where the threshold was exceeded: "ThresholdExceeded".</div>
 <section class="detail" id="JSONField_TimedOut">
 <h3>JSONField_TimedOut</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-220">JSONField_TimedOut</a></span></div>
-<div class="block">The name of the JSON boolean that holds timed out flag: "IsTimedOut".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-227">JSONField_TimedOut</a></span></div>
+<div class="block"><p>The name of the JSON boolean that holds timed out flag:
+"IsTimedOut".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -889,9 +903,9 @@ section runs where the threshold was exceeded: "ThresholdExceeded".</div>
 <section class="detail" id="JSONField_TimedOutRuns">
 <h3>JSONField_TimedOutRuns</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-227">JSONField_TimedOutRuns</a></span></div>
-<div class="block">The name of the JSON Number that holds the number of performance
-section runs that timed out: "TimedOut".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-234">JSONField_TimedOutRuns</a></span></div>
+<div class="block"><p>The name of the JSON Number that holds the number of
+performance section runs that timed out: "TimedOut".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -907,9 +921,9 @@ section runs that timed out: "TimedOut".</div>
 <section class="detail" id="JSONField_Unit">
 <h3>JSONField_Unit</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-237">JSONField_Unit</a></span></div>
-<div class="block">The name of the JSON String that holds the unit for the dimension from
-a dimensioned value: "Unit".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-244">JSONField_Unit</a></span></div>
+<div class="block"><p>The name of the JSON String that holds the unit for the
+dimension from a dimensioned value: "Unit".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -927,9 +941,9 @@ a dimensioned value: "Unit".</div>
 <section class="detail" id="JSONField_Value">
 <h3>JSONField_Value</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-247">JSONField_Value</a></span></div>
-<div class="block">The name of the JSON Number that holds the value from a dimensioned
-value: "Value".</div>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-254">JSONField_Value</a></span></div>
+<div class="block"><p>The name of the JSON Number that holds the value from a
+dimensioned value: "Value".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -947,11 +961,11 @@ value: "Value".</div>
 <section class="detail" id="MBEAN_TYPE">
 <h3>MBEAN_TYPE</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-256">MBEAN_TYPE</a></span></div>
-<div class="block">The type for the
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-263">MBEAN_TYPE</a></span></div>
+<div class="block"><p>The type for the
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ObjectName.html" title="class or interface in javax.management" class="external-link"><code>ObjectName</code></a>
 identifying the Performance Logging MBean
-in the MBean server: "PerformanceLogging".</div>
+in the MBean server: "PerformanceLogging".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -967,10 +981,10 @@ in the MBean server: "PerformanceLogging".</div>
 <section class="detail" id="NOTIFICATION_Type">
 <h3>NOTIFICATION_Type</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-263">NOTIFICATION_Type</a></span></div>
-<div class="block">The type for the
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-270">NOTIFICATION_Type</a></span></div>
+<div class="block"><p>The type for the
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/Notification.html" title="class or interface in javax.management" class="external-link"><code>Notification</code></a>
-instances emitted by Performance Logging MBean: "org.tquadrat.foundation.perflog.SectionExec".</div>
+instances emitted by Performance Logging MBean: "org.tquadrat.foundation.perflog.SectionExec".</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -994,7 +1008,7 @@ instances emitted by Performance Logging MBean: "org.tquadrat.foundation.perflog
 <section class="detail" id="close()">
 <h3>close</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-271">close</a></span>()</div>
+<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-278">close</a></span>()</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/AutoCloseable.html#close()" title="class or interface in java.lang" class="external-link">close</a></code>&nbsp;in interface&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link">AutoCloseable</a></code></dd>
@@ -1006,7 +1020,7 @@ instances emitted by Performance Logging MBean: "org.tquadrat.foundation.perflog
 <section class="detail" id="connect(int,javax.management.NotificationListener)">
 <h3>connect</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="PerfLogRemote.html" title="interface in org.tquadrat.foundation.perflog.remote">PerfLogRemote</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-291">connect</a></span><wbr><span class="parameters">(int&nbsp;registryPort,
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="PerfLogRemote.html" title="interface in org.tquadrat.foundation.perflog.remote">PerfLogRemote</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-298">connect</a></span><wbr><span class="parameters">(int&nbsp;registryPort,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/NotificationListener.html" title="class or interface in javax.management" class="external-link">NotificationListener</a>&nbsp;listener)</span>
                       throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/InstanceNotFoundException.html" title="class or interface in javax.management" class="external-link">InstanceNotFoundException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></span></div>
@@ -1036,7 +1050,7 @@ on the same machine).</p></div>
 <section class="detail" id="connect(java.lang.String,int,int,javax.management.NotificationListener)">
 <h3>connect</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="PerfLogRemote.html" title="interface in org.tquadrat.foundation.perflog.remote">PerfLogRemote</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-324">connect</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;hostName,
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="PerfLogRemote.html" title="interface in org.tquadrat.foundation.perflog.remote">PerfLogRemote</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-331">connect</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;hostName,
  int&nbsp;registryPort,
  int&nbsp;dataPort,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/NotificationListener.html" title="class or interface in javax.management" class="external-link">NotificationListener</a>&nbsp;listener)</span>
@@ -1074,15 +1088,15 @@ running on different machines).</p></div>
 <section class="detail" id="getMBeanInfo()">
 <h3>getMBeanInfo</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/MBeanInfo.html" title="class or interface in javax.management" class="external-link">MBeanInfo</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-351">getMBeanInfo</a></span>()
+<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/MBeanInfo.html" title="class or interface in javax.management" class="external-link">MBeanInfo</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-358">getMBeanInfo</a></span>()
                 throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ReflectionException.html" title="class or interface in javax.management" class="external-link">ReflectionException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/InstanceNotFoundException.html" title="class or interface in javax.management" class="external-link">InstanceNotFoundException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/IntrospectionException.html" title="class or interface in javax.management" class="external-link">IntrospectionException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></span></div>
-<div class="block">Returns the
+<div class="block"><p>Returns the
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/MBeanInfo.html" title="class or interface in javax.management" class="external-link"><code>MBeanInfo</code></a>
-for the performance logging MBean.</div>
+for the performance logging MBean.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The <code>MBeanInfo</code>.</dd>
@@ -1105,10 +1119,10 @@ for the performance logging MBean.</div>
 <section class="detail" id="getPerfLogMBeanObjectName()">
 <h3>getPerfLogMBeanObjectName</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ObjectName.html" title="class or interface in javax.management" class="external-link">ObjectName</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-360">getPerfLogMBeanObjectName</a></span>()</div>
-<div class="block">Returns the
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ObjectName.html" title="class or interface in javax.management" class="external-link">ObjectName</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-367">getPerfLogMBeanObjectName</a></span>()</div>
+<div class="block"><p>Returns the
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ObjectName.html" title="class or interface in javax.management" class="external-link"><code>ObjectName</code></a>
-for the Performance Logging MBean.</div>
+for the Performance Logging MBean.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The object name for the MBean.</dd>
@@ -1120,7 +1134,7 @@ for the Performance Logging MBean.</div>
 <section class="detail" id="getPerformanceSection(java.lang.String)">
 <h3>getPerformanceSection</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-378">getPerformanceSection</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span>
+<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-385">getPerformanceSection</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span>
                       throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ReflectionException.html" title="class or interface in javax.management" class="external-link">ReflectionException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/InstanceNotFoundException.html" title="class or interface in javax.management" class="external-link">InstanceNotFoundException</a>,
@@ -1151,7 +1165,7 @@ for the Performance Logging MBean.</div>
 <section class="detail" id="getPerformanceSections()">
 <h3>getPerformanceSections</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>[]</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-396">getPerformanceSections</a></span>()
+<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>[]</span>&nbsp;<span class="element-name"><a href="../../../../../../src-html/org.tquadrat.foundation.perflog.remote/org/tquadrat/foundation/perflog/remote/PerfLogRemote.html#line-403">getPerformanceSections</a></span>()
                          throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/ReflectionException.html" title="class or interface in javax.management" class="external-link">ReflectionException</a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.management/javax/management/AttributeNotFoundException.html" title="class or interface in javax.management" class="external-link">AttributeNotFoundException</a>,

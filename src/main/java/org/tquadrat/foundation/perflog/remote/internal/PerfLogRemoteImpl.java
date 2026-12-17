@@ -48,7 +48,7 @@ import org.tquadrat.foundation.perflog.remote.PerfLogRemote;
  *  <p>{@summary The implementation of
  *  {@link PerfLogRemote }.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: PerfLogRemoteImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.25.0
  *
@@ -67,7 +67,7 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
      *  {@link PerfLogRemote}
      *  in case that was not properly closed.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
      *  @version $Id: PerfLogRemoteImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
      *  @since 0.25.0
      *
@@ -110,32 +110,29 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
     }
     //  record Janitor
 
-        /*-----------*\
-    ====** Constants **========================================================
-        \*-----------*/
-
         /*------------*\
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The
+     *  <p>{@summary The
      *  {@link Cleanable}
-     *  for this instance.
+     *  for this instance.}</p>
      */
     private final Cleanable m_Cleanable;
 
     /**
-     *  The connection to the MBean.
+     *  <p>{@summary The connection to the MBean.}</p>
      */
     private final MBeanServerConnection m_Connection;
 
     /**
-     *  The flag the indicates whether this remote is (still) active.
+     *  <p>{@summary The flag that indicates whether this remote is (still)
+     *  active.}</p>
      */
     private boolean m_IsActive;
 
     /**
-     *  The caretaker for this instance.
+     *  <p>{@summary The caretaker for this instance.}</p>
      */
     @SuppressWarnings( "FieldCanBeLocal" )
     private final Janitor m_Janitor;
@@ -144,13 +141,13 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The cleaner that is used to finalise instances of
-     *  {@code PerfLogRemoteImpl}.
+     *  <p>{@summary The cleaner that is used to finalise instances of
+     *  {@code PerfLogRemoteImpl}.}</p>
      */
     private static final Cleaner m_Cleaner = Cleaner.create();
 
     /**
-     *  The object name for the Performance Logging MBean.
+     *  <p>{@summary The object name for the Performance Logging MBean.}</p>
      */
     private static final ObjectName m_ObjectName;
 
@@ -172,7 +169,7 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code PerfLogRemoteImpl}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  url The service URL for the connection to the MBean server.
      *  @param  listener    The notification listener that receives the
@@ -206,7 +203,7 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
      *  <p>{@summary Checks whether this performance logging remote is still
      *  active.} Throws an
      *  {@link IllegalStateException}
-     *  if not.
+     *  if not.</p>
      *
      *  @return {@true} if the instance is still active.
      *  @throws IllegalStateException
@@ -275,9 +272,9 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
     }   //  getMBeanInfo()
 
     /**
-     *  Returns the
+     *  <p>{@summary Returns the
      *  {@link ObjectName}
-     *  for the Performance Logging MBean.
+     *  for the Performance Logging MBean.}</p>
      *
      *  @return The object name for the MBean.
      */
