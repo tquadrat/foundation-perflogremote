@@ -49,12 +49,12 @@ import org.tquadrat.foundation.perflog.remote.PerfLogRemote;
  *  {@link PerfLogRemote }.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: PerfLogRemoteImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: PerfLogRemoteImpl.java 1344 2026-12-17 09:53:25Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: PerfLogRemoteImpl.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: PerfLogRemoteImpl.java 1344 2026-12-17 09:53:25Z tquadrat $" )
 @API( status = INTERNAL, since = "0.25.0" )
 public final class PerfLogRemoteImpl implements PerfLogRemote
 {
@@ -68,7 +68,7 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
      *  in case that was not properly closed.}</p>
      *
      *  @author Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: PerfLogRemoteImpl.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @version $Id: PerfLogRemoteImpl.java 1344 2026-12-17 09:53:25Z tquadrat $
      *  @since 0.25.0
      *
      *  @param  objectName  The object name that is used to connect to the
@@ -81,7 +81,7 @@ public final class PerfLogRemoteImpl implements PerfLogRemote
      *
      *  @UMLGraph.link
      */
-    @ClassVersion( sourceVersion = "$Id: PerfLogRemoteImpl.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: PerfLogRemoteImpl.java 1344 2026-12-17 09:53:25Z tquadrat $" )
     @API( status = INTERNAL, since = "0.25.0" )
     private record Janitor( ObjectName objectName, JMXServiceURL url, JMXConnector connector, MBeanServerConnection connection, NotificationListener listener ) implements Runnable
     {

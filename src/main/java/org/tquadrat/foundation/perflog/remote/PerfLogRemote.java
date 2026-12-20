@@ -42,12 +42,12 @@ import org.tquadrat.foundation.perflog.remote.internal.PerfLogRemoteImpl;
  *  Performance Logging and Monitoring.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: PerfLogRemote.java 1248 2026-05-17 11:08:34Z tquadrat $
+ *  @version $Id: PerfLogRemote.java 1344 2026-12-17 09:53:25Z tquadrat $
  *  @since 0.25.0
  *
  *  @UMLGraph.link
  */
-@ClassVersion( sourceVersion = "$Id: PerfLogRemote.java 1248 2026-05-17 11:08:34Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: PerfLogRemote.java 1344 2026-12-17 09:53:25Z tquadrat $" )
 @API( status = STABLE, since = "0.25.0" )
 public sealed interface PerfLogRemote extends AutoCloseable
     permits PerfLogRemoteImpl

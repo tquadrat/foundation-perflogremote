@@ -8,8 +8,8 @@ The Remote Client for Foundation Performance Logging and Monitoring Extension
     <dependency>
       <groupId>org.tquadrat.library</groupId>
       <artifactId>org.tquadrat.foundation.perflog.remote</artifactId>
-      <version>0.25.16</version>
+      <version>0.25.17</version>
     </dependency>
     ```
 ---  
-Last updated: 2026-12-17T10:22:13.553892375+01:00[Europe/Berlin]
+Last updated: 2026-12-20T13:53:08.007077907+01:00[Europe/Berlin]
