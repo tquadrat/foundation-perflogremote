@@ -12,4 +12,4 @@ The Remote Client for Foundation Performance Logging and Monitoring Extension
     </dependency>
     ```
 ---  
-Last updated: 2026-12-24T17:34:48.203929363+01:00[Europe/Berlin]
+Last updated: 2026-12-25T12:59:42.31082372+01:00[Europe/Berlin]
